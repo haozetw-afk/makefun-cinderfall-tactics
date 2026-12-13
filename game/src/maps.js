@@ -1,0 +1,66 @@
+// Three hand-built battles. Terrain letters are defined in config.js.
+export const MAPS = [
+  {
+    id: "ford",
+    name: "I. The Ember Ford",
+    brief: "Cross the river and break the ash patrol before it burns the bridge shrine.",
+    objective: "Defeat every enemy",
+    rows: [
+      "....f..~..f",
+      ".f....f~...",
+      "...rr..b.f.",
+      ".f.rr..~..h",
+      "....f..~.f.",
+      "..h....b...",
+      ".f...f.~.r.",
+      "....g..~...",
+    ],
+    heroes: [[0, 2], [0, 4], [1, 6], [0, 6]],
+    foes: [
+      ["husk", 9, 1], ["husk", 10, 3], ["spitter", 9, 5],
+      ["brute", 10, 6], ["husk", 8, 3], ["spitter", 10, 0],
+    ],
+  },
+  {
+    id: "wood",
+    name: "II. Cinderwood Ambush",
+    brief: "Wraiths hunt between the black pines. Forest cover is your shield — use it.",
+    objective: "Defeat every enemy · survive the ambush",
+    rows: [
+      ".f.f...f.f.",
+      "f..rr.f...f",
+      "..f....h.f.",
+      ".h.frr...f.",
+      "f...f..f...",
+      "..f..g.f.h.",
+      ".f...rr..f.",
+      "f..f....f..",
+    ],
+    heroes: [[0, 3], [0, 5], [1, 4], [0, 1]],
+    foes: [
+      ["wraith", 9, 1], ["husk", 10, 3], ["spitter", 8, 5],
+      ["wraith", 10, 6], ["brute", 9, 4], ["husk", 7, 2], ["spitter", 10, 0],
+    ],
+  },
+  {
+    id: "gate",
+    name: "III. The Ashen Gate",
+    brief: "The Gate Tyrant holds the shrine. Bring down the tyrant and its court.",
+    objective: "Defeat the Gate Tyrant and its court",
+    rows: [
+      "..f..rr..f.",
+      ".h...rr..h.",
+      "....fggf...",
+      ".rr..gg..rr",
+      ".rr..gg..rr",
+      "....fggf...",
+      ".h...rr..h.",
+      "..f..rr..f.",
+    ],
+    heroes: [[0, 2], [0, 5], [1, 3], [1, 5]],
+    foes: [
+      ["tyrant", 8, 3], ["wraith", 9, 1], ["brute", 9, 5],
+      ["spitter", 10, 2], ["spitter", 10, 5], ["husk", 7, 6], ["husk", 7, 1],
+    ],
+  },
+];
